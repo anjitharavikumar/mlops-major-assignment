@@ -1,0 +1,6 @@
+scikit-learn
+joblib
+numpy
+pillow
+flask
+gunicorn
